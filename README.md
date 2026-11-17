@@ -13,6 +13,7 @@ This repository has everything you need to start:
 | [`Murf-Falcon-TTS-on-SageMaker.ipynb`](Murf-Falcon-TTS-on-SageMaker.ipynb) | Notebook: deploy, list voices, real-time, streaming, word timestamps, batch transform, clean up |
 | [`examples/invoke.py`](examples/invoke.py) | Command-line client for real-time, response streaming and bidirectional streaming |
 | [`samples/`](samples) | Example requests and a response for each mode |
+| [`integrations/`](integrations) | Works with Pipecat, LiveKit Agents and Amazon Connect: plugins, example voice agents with Amazon Transcribe and Bedrock, reference architectures |
 
 **Contents:** [Getting started](#getting-started) ·
 [Choosing a voice, language and style](#choosing-a-voice-language-and-style) ·

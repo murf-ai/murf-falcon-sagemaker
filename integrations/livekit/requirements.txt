@@ -1,0 +1,5 @@
+livekit-agents>=1.8
+livekit-plugins-aws>=1.8
+livekit-plugins-silero>=1.8
+aws-sdk-sagemaker-runtime-http2>=0.10
+boto3

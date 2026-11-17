@@ -4,7 +4,7 @@
     python examples/invoke.py <endpoint> stream    --text "Hello there." --out hello.mp3
     python examples/invoke.py <endpoint> bidi      --out session.pcm
 
-``bidi`` needs ``pip install aws-sdk-sagemaker-runtime-http2`` (Python 3.12+).
+``bidi`` needs ``pip install "aws-sdk-sagemaker-runtime-http2<0.10"`` (Python 3.12+).
 """
 from __future__ import annotations
 

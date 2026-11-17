@@ -1,0 +1,3 @@
+pipecat-ai[aws,sagemaker,silero,webrtc,runner]>=1.16
+boto3
+python-dotenv
