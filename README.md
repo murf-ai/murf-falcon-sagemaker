@@ -279,8 +279,8 @@ and latency. Text is never logged.
   any third party.
 - Everything the model needs is inside the model package; nothing is downloaded
   at start-up.
-- Generated audio carries an inaudible [AudioSeal](https://github.com/facebookresearch/audioseal)
-  watermark that identifies it as synthetic speech.
+- Generated audio carries an inaudible watermark that identifies it as synthetic
+  speech.
 
 ## Pricing
 
@@ -294,6 +294,14 @@ See the listing for current prices.
 | Version | Notes |
 |---|---|
 | 1.0.1 | Initial release: 141 voices in 42 locales; voice styles and cross-language voices; real-time, response streaming, bidirectional streaming and batch transform. |
+
+## Outside AWS, or air-gapped
+
+The same Falcon 2.1 model also runs on your own NVIDIA GPUs, in your data centre,
+another cloud, Kubernetes, or a network with no internet access:
+[Murf On-Prem](https://murf.ai/api/docs/on-premise/overview). Its requirements,
+install steps and API are public; the bundle and license come with an agreement
+with Murf.
 
 ## Support
 
